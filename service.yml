@@ -9,8 +9,8 @@ labels:
 - metrics
 options:
 - version: '3.13'
-  tag: 3.13-r2
-  digest: sha256:fb6949b873f7925e67509295a92239553b174f95469ab1a1faf5b8d908c4fae3
+  tag: 3.13-r3
+  digest: sha256:6d515eea5906089b015003291ffd40d31b06375730a3c9c6972ae80e0f2be24e
   default: true
   eol: '2027-07-31T00:00:00+00:00'
 endpoints:
